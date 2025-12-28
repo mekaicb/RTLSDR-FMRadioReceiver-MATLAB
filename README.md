@@ -1,1 +1,1 @@
- The code applies sampling, demodulation, and filtering techniques to output clear audio for an adjustable FM station.  Signal Analyzer is used to view peaks in the frequency domain.
+This project implements an FM radio receiver using an RTL‑SDR. The script performs frequency tuning, resampling, filtering, and FM demodulation to produce clear audio from an adjustable FM station. A Spectrum Analyzer is included to visualize the signal in the frequency domain and observe peaks around the tuned frequency.
